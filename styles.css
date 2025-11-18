@@ -1,0 +1,160 @@
+/* ========================================= */
+/* 1. RESET BÁSICO Y PROPIEDADES GLOBALES    */
+/* ========================================= */
+
+/* Instrucciones 1, 2, 3, 6: Reset, Fuentes, Box-Sizing y Body */
+h1, h2, h3, p, body, div {
+    /* Reset de margen y padding, y familia de fuentes */
+    margin: 0;
+    padding: 0;
+    font-family: Tahoma, helvetica, sans-serif; 
+}
+
+* {
+    /* box-sizing con valor border-box */
+    box-sizing: border-box; 
+}
+
+body {
+    /* Color de fondo blanco y tamaño de fuente 0.9em */
+    background-color: white; 
+    font-size: 0.9em; 
+}
+
+/* ========================================= */
+/* 2. ESTILOS DE ENCABEZADOS Y PÁRRAFO       */
+/* ========================================= */
+
+/* Instrucción 4: h1 */
+h1 {
+    font-size: 1.8em; 
+    /* Margen: 0.25em arriba/abajo, 0 izquierda/derecha */
+    margin: 0.25em 0; 
+    /* Padding: 0.5em arriba/abajo, 0 izquierda/derecha */
+    padding: 0.5em 0; 
+}
+
+/* Instrucción 5: h2 */
+h2 {
+    font-size: 1.2em; 
+    /* Margen superior 0.5em, inferior 0.25em */
+    margin: 0.5em 0 0.25em; 
+    /* Padding 12.960: Usamos px como unidad para evitar errores */
+    padding: 12px; 
+}
+
+/* Instrucción 7: Párrafo */
+p {
+    font-size: 0.9em; 
+    margin-bottom: 1em; 
+}
+
+/* ========================================= */
+/* 3. ESTILOS DE <ARTICLE> Y POSTS           */
+/* ========================================= */
+
+/* Instrucción 8: article */
+article {
+    background-color: #f5f5f5; 
+    width: 70%; 
+    margin-top: 3em; 
+    /* Margen izquierdo y derecho auto (para centrar) */
+    margin-left: auto; 
+    margin-right: auto; 
+    padding-bottom: 1em; 
+}
+
+/* Instrucción 9: div dentro de article (div que contiene el texto del post) */
+.information > div {
+    /* La propiedad clear con el valor right */
+    clear: right; 
+}
+
+/* Instrucción 10: figure */
+figure {
+    position: relative; 
+    float: left; 
+}
+
+/* Instrucción 11: figcaption */
+figcaption {
+    width: 143px; 
+    background-color: black; 
+    color: white; 
+    height: 20px; 
+    position: absolute; 
+    top: 130px; 
+    left: 0; 
+    /* Padding derecho 0.5em, los restantes 0 */
+    padding: 0 0.5em 0 0; 
+}
+
+/* Instrucción 12: .overimage (la imagen NEW) */
+.overimage {
+    position: absolute; 
+    left: 1px; 
+    bottom: 3px; 
+}
+
+/* Instrucción 13: .information (el contenedor de cada post) */
+.information {
+    overflow: auto; 
+    border-top: 1px solid #ff8800; 
+}
+
+/* Instrucción 14: .linkbutton (enlace "Leer más") */
+.linkbutton {
+    background-color: #FF8800; 
+    color: white; 
+    text-decoration: none; 
+    font-size: 0.75em; 
+    float: right; 
+    padding: 0.8em; 
+    margin-right: 1em; 
+    /* El enlace es desplegado como un elemento de bloque */
+    display: block; 
+}
+
+/* ========================================= */
+/* 4. ESTILOS DE <footer>                    */
+/* ========================================= */
+
+/* Instrucción 15: footer */
+footer {
+    background-color: #474747; 
+    color: #cbcbcb; 
+    min-width: 100%; 
+    margin-top: 2em; 
+    padding: 1em; 
+}
+
+/* Instrucción 16: h2 dentro de footer */
+footer h2 {
+    color: #a4a1a1; 
+}
+
+/* Instrucción 17: .footer (contenedor de "Posts relacionados") */
+.footer {
+    /* Margen derecho e izquierdo de 1.5em y flota a la izquierda */
+    margin-left: 1.5em; 
+    margin-right: 1.5em; 
+    float: left; 
+    border-top: 1px solid #ff8800; 
+    max-width: 100%; 
+}
+
+/* Instrucción 18: imágenes dentro de footer */
+footer img {
+    margin: 3px; 
+    width: 45px; 
+    height: 45px; 
+}
+
+/* Instrucción 19: .footerSection (contenedor de "Acerca de nosotros") */
+.footerSection {
+    margin-right: 1.5em; 
+    padding: 0.26em; 
+    overflow: hidden; 
+    min-width: 70%; 
+    border-top: 1px solid #ff8800; 
+}
